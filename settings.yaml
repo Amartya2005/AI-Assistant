@@ -1,0 +1,14 @@
+assistant:
+  name: Jarvis
+  greet_user: true
+  joke_skill: true
+
+voice:
+  engine: pyttsx3
+  rate: 180
+  volume: 1.0
+  default_voice: default
+
+time:
+  format_24hr: false
+
